@@ -182,6 +182,9 @@ license: CC BY-NC-SA 4.0 International
 - [scikit-learn – Tuning the decision threshold for class prediction](https://scikit-learn.org/stable/modules/classification_threshold.html) · Trennung von Score und Entscheidung; Validierung des Schwellenwerts · Zuletzt abgerufen: 2026-11-25 · [M19-L3](30-M19-L03.md)
 - [NIST – AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) · Freiwilliger Rahmen für KI-Risikomanagement · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
 
+- [Europäischer Datenschutzausschuss (EDSA) – Datenschutzgrundlagen](https://www.edpb.europa.eu/sme/learn-the-basics/data-protection-basics_de) · [M14-L02](30-M14-L02.md): Verarbeitungsgrundsätze, Rechtsgrundlage und Nachweisbarkeit; keine Prüfung des Art. 6 Abs. 4 im Einzelnen · Web-Text fachlich geprüft: 2026-12-03; direkter HTTP-Abruf und aktuelle Rechtsprüfung offen · Abrufdatum unbekannt
+- [Europäischer Datenschutzausschuss (EDSA) – Be compliant (englisch)](https://www.edpb.europa.eu/sme/be-compliant/be-compliant_en) · [M14-L02](30-M14-L02.md): Technikgestaltung, datenschutzfreundliche Voreinstellungen und Folgenabschätzung bei voraussichtlich hohem Risiko · Web-Text fachlich geprüft: 2026-12-03; direkter HTTP-Abruf und aktuelle Rechtsprüfung offen · Abrufdatum unbekannt
+
 ## Prüfstatus {#S2}
 
 Die Curriculumsquellen belegen den Themenrahmen, nicht sämtliche fachlichen Aussagen. Fachseiten wurden in unterschiedlicher Tiefe geprüft; die vollständige Fachbeleg- und direkte HTTP-Prüfung bleibt offen. Für die DSGVO wurden ausgewählte Artikel der englischen Amtsblattfassung eingesehen; der ältere zweisprachige Abruf bleibt als unvollständig dokumentiert. Suchvorschauen sind kein erfolgreicher Vollabruf.
